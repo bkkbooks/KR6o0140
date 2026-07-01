@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6o0140/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 佛說八大靈塔名號經
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T32/T32n1685.xml
+    old_id: T32n1685
+hash: sha256:048a005542488ae19a0b21a0a14b2b86df50e8570fb3d6bee4215adcadb0ef3c
