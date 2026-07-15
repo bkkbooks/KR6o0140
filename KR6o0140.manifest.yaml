@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6o0140/v1
 canonical_location: https://kanripo.org/bkk/KR6o0140/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 佛說八大靈塔名號經
   identifiers:
@@ -34,10 +34,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6o0140_000.yaml, hash: 'sha256:048a005542488ae19a0b21a0a14b2b86df50e8570fb3d6bee4215adcadb0ef3c'}
-  - {seq: 1, filename: KR6o0140_001.yaml, hash: 'sha256:87824b632d7f9f89d70c9e908166c16ccf81e54917462164415480ecdfdafe0d'}
+  - {seq: 1, filename: KR6o0140_001.yaml, hash: 'sha256:50ecb26c8c6b55eefa621a626659a8420857153ab887c919f14b0cc86d1642c0'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6o0140_000.markers.yaml, hash: 'sha256:eacca94a0ee47710cbea4e647e0884d7659250d31cadd11d9fa014019be4535c'}
-  - {seq: 1, role: markers, filename: assets/KR6o0140_001.markers.yaml, hash: 'sha256:30995b1a2384e85b1d6d396c26a0c4899959100270647d74f57c09a824072397'}
+  - {seq: 1, role: markers, filename: assets/KR6o0140_001.markers.yaml, hash: 'sha256:7e6411c3157d37835cb2f5f129da4e37e964ae9e9c89640d3d198cf580788a31'}
 table_of_contents:
 - ref:
     seq: 1
@@ -49,4 +49,7 @@ table_of_contents:
   label: 佛說八大靈塔名號經
   type: juan
   level: 1
-hash: sha256:d2e9fe49c2f263f5f8d2d2e46d275720aa8fcb59d214d44eec5ed68c27be90f7
+hash: sha256:9ae82a72679f390905f6606e2b6722b78d081a78dc31380ce1b3b01af3bd2f7c
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
